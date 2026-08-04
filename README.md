@@ -123,9 +123,9 @@ Full-stack MERN developer with production-level experience building AI-integrate
 	<tr>
 		<td colspan="2" align="center">
 			<picture>
-				<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doctorbhh/doctorbhh/main/dist/github-snake-dark.svg" />
-				<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/doctorbhh/doctorbhh/main/dist/github-snake.svg" />
-				<img alt="github-snake" src="https://raw.githubusercontent.com/doctorbhh/doctorbhh/main/dist/github-snake.svg" />
+				<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/doctorbhh/doctorbhh/main/github-user-contribution.svg" />
+				<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/doctorbhh/doctorbhh/main/github-user-contribution.svg" />
+				<img alt="github-snake" src="https://raw.githubusercontent.com/doctorbhh/doctorbhh/main/github-user-contribution.svg" />
 			</picture>
 		</td>
 	</tr>
